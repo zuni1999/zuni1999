@@ -1,10 +1,29 @@
-- 👋 Hi, I’m @zuni1999
-- 👀 I’m interested in react.js
-- 🌱 I’m currently learning software developement
-- 💞️ I’m looking to collaborate on blockchain
-- 📫 How to reach me zunairanaveed3000@gmail.com
+# Zunaira Naveed
 
-<!---
-zuni1999/zuni1999 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**UI/UX & AI Product Designer** · Lahore, Pakistan (GMT+5) · Open to remote work
+
+I design web and mobile apps, SaaS workflows and design systems, and turn complex requirements into clear interfaces. I work mainly in Figma, and I build interactive prototypes and websites with AI-assisted development.
+
+**[View my portfolio](https://zunaira-site.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/zoni/) · [Behance](https://www.behance.net/zunairanaveed12) · [Dribbble](https://dribbble.com/zunairanaveed) · [Email](mailto:zunairanaveed3000@gmail.com)
+
+## Selected work
+
+| Project | What I designed |
+| --- | --- |
+| [Kean Fire Safety](https://zunaira-site.vercel.app/work/kean) | Training app for iOS, Android and tablets, with App Store and Google Play screenshots |
+| [Thakeel Al-Arabia](https://zunaira-site.vercel.app/work/thakeel) | Heavy-equipment marketplace for web and mobile, in English and Arabic |
+| [Kluger](https://zunaira-site.vercel.app/work/kluger) | Dark-theme smart home app for mobile and iPad |
+| [R3P](https://zunaira-site.vercel.app/work/r3p) | Multi-role platform for the Government of Punjab: lead UX and design system |
+| [ESG Tree](https://zunaira-site.vercel.app/work/esg) | ESG data and benchmarking platform for investment funds |
+
+## What I do
+
+- **Product design:** user research, information architecture, user flows, wireframes, prototypes and usability testing
+- **Design systems:** Figma components, variants and variables, light and dark themes, documentation and developer handoff
+- **Tools:** Figma, Framer, ShadCN, Photoshop, Illustrator, Claude and Figma Make
+- **Code:** HTML, CSS and basic React Native
+
+## On GitHub
+
+- [portfolio-site](https://github.com/zuni1999/portfolio-site): my portfolio with 13 case studies, built with React and Vite
+- [nexestate](https://github.com/zuni1999/nexestate): an interactive real-estate concept with a 3D property gallery, built with Claude

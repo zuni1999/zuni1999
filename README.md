@@ -26,5 +26,6 @@ I design web and mobile apps, SaaS workflows and design systems, and turn comple
 ## On GitHub
 
 - [listen-app](https://github.com/zuni1999/listen-app): a calm AI listening app prototype with light and dark themes, built with Expo, React Native and Claude
+- [change-order-review](https://github.com/zuni1999/change-order-review): an AI-assisted review flow for construction change orders, built with React, TypeScript and Codex
 - [portfolio-site](https://github.com/zuni1999/portfolio-site): my portfolio with 13 case studies, built with React and Vite
 - [nexestate](https://github.com/zuni1999/nexestate): an interactive real-estate concept with a 3D property gallery, built with Claude
